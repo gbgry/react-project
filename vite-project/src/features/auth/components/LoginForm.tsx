@@ -1,11 +1,12 @@
 import { useState, type FormEvent } from "react";
-import LoginHeader from "../../../components/auth/LoginHeader";
-import Divider from "../../../components/auth/Divider";
-import SocialLogin from "../../../components/auth/SocialLogin";
-import EmailInput from "../../../components/auth/EmailInput";
-import PasswordInput from "../../../components/auth/passwordInput";
-import RememberForgot from "../../../components/auth/RememberForget";
+
 import Button from "../../../components/ui/Button";
+import LoginHeader from "../../../components/ui/LoginHeader";
+import EmailInput from "../../../components/ui/EmailInput";
+import PasswordInput from "../../../components/ui/passwordInput";
+import RememberForgot from "../../../components/ui/RememberForget";
+import Divider from "../../../components/ui/Divider";
+import SocialLogin from "../../../components/ui/SocialLogin";
 
 export default function LoginForm() {
   const [showPassword, setShowPassword] = useState(false);
