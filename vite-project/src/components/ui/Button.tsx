@@ -1,13 +1,9 @@
-
 interface ButtonProps {
   loading: boolean;
   success: boolean;
 }
 
-export default function Button({
-  loading,
-  success,
-}: ButtonProps) {
+export default function Button({ loading, success }: ButtonProps) {
   return (
     <button
       type="submit"

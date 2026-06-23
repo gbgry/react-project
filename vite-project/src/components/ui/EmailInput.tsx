@@ -1,13 +1,9 @@
-
 interface EmailInputProps {
   email: string;
   setEmail: (value: string) => void;
 }
 
-
 export default function EmailInput({ email, setEmail }: EmailInputProps) {
-
-
   return (
     <div>
       <label className="block text-xs font-medium text-gray-600 mb-1.5">
